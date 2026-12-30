@@ -71,7 +71,8 @@ juce_add_plugin(CoolSynth
     # this company and target, written out so a renamed target keeps it.
     BUNDLE_ID com.tomcoolpxl.CoolSynth
     # AU (AUv2, D234, D624) is built on the Mac only: JUCE leaves it out on Windows and Linux.
-    FORMATS Standalone VST3 AU
+    FORMATS Standalone VST3 AU LV2
+    LV2URI "urn:tomcoolpxl:CoolSynth"
     # An instrument ('aumu'), written out though IS_SYNTH gives it already, so a later MIDI setting cannot turn it into
     # a music effect. Not sandbox-safe: CoolSynth reads Music/CoolSynth and Documents, writes its settings and may open
     # its MCP port and the MiniLab's MIDI ports.
