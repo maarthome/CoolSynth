@@ -94,16 +94,25 @@ After 0.31.0: the designer's and the owner's wishes from their talk of 2026-12-2
 ## The owner's feedback on 1.0.0-rc.1 (2026-12-30), for the next candidate
 
 Built for candidate 2; left open:
-- More height for the cards, shared out: the Layer cards now have the slot cards' room under the value line (94
-  high), and at 1280 by 985 the Synth view leaves 4 px under Fx with the pinned row shown, 80 with it hidden. The
-  owner decides where height goes; then `designHeights::layerLane` (99, the facts and the 987) is brought in line,
-  as the page's Layer lane is a lane's 102 since this fix.
-- The README's and the guide's pictures show Ice: reshoot them in Studio, the default look now.
+- Done after candidate 2 (the owner's option B, 2026-12-30): every card 98 high in lanes that keep their heights,
+  2 over and under the cards (`laneTopPad` 2), the value line 6.5 over a card's foot; the pinned row always shown,
+  its switch gone. `designHeights::layerLane` is 102 as the page's, the fullest panel 990 (the headless frame).
+- The README's and the guide's pictures show Ice: reshoot them in Studio, the default look now. They also still
+  show cards 94 high and the pinned row's switch.
+- Two "Prototyping facts" tests fail: the Arp's Division list has 13 choices in the committed facts and 16 in the
+  code (from before option B; regenerate the facts or fix the list).
 - The large-view mark: an EQ card edited in place (its bands far enough apart) has no mark while it edits there;
   the Arp's large view opens from the Arp window's plate, not from a card picture, so it has none.
 - Pitch bend's and Velocity's tiles not dimmed by their built-in routes: the stand-in synth has no such routes
   (link-fake.js FIXED), so it was checked by reading mods.js only.
 - With kit=1 in the address the title bar's lamp buttons (Keys, ?) have no lamp style (panel-look.css is not loaded).
+- The clear cross on a card has not been seen under a real pointer in the app (it shows only on hover).
+
+Asked by the owner on the side (2026-12-30), not for 1.0: Flatpak.
+- The app as a Flatpak: a manifest that builds from source without network, on the GNOME runtime (it carries
+  WebKitGTK), sound through PipeWire's JACK layer, MIDI and the samples folder as declared permissions.
+- The plugins for DAWs installed as Flatpaks: a Flathub add-on under `org.freedesktop.LinuxAudio.Plugins`; whether
+  the web view works inside a host's runtime must be tried first.
 
 ## The owner's selection (D596, D597), the open list's head
 

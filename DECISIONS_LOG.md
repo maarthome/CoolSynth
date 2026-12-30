@@ -13970,3 +13970,24 @@ The owner named 0.37.0's list from a pick list: try the plugin in a DAW and fix,
 - The clear cross goes inside the card's side column, centred, above the arrow. The lead's first reading (on the name's line, left of the column) was wrong and was corrected by the owner with a picture.
 - Taken as the owner said or as recommended, without a question: Studio as the default look; the hints switch as a "?" button with a light on the top bar and a Preferences row (Serum 2 has the preference, Live the on-screen switch); the computer-keys light as a Keys button after Arp, both showing only their light; Hide and Show for the on-screen keys; an expand icon on pictures with a large view; the Output dot dragging pan and level, the Voices picture removed; the Matrix's Moves column capped; the chain chips unchanged but for their hint.
 - Open: sharing out the Synth view's spare height between the cards waits for measured numbers and the owner's choice. The lead started the build before the owner said go; he gave the go afterwards.
+
+## D702: release candidate 2 of 1.0.0, and AGENTS.md as the main instruction file (2026-12-30)
+
+- v1.0.0-rc.2 is out as the latest release, on 6a8e1576: the owner's feedback on rc.1 (D701), built in c8e1d869 and 3c842354. Validators run 52734555493 green on the commit; release run 52738100629 published 19 files; the Scoop bucket offers 1.0.0-rc.2.
+- Checked in the real app through its own tools: the title bar's Arp, Keys and ? buttons, Hide at the foot, the Mods lane with two cards open and lit tabs, the large-view marks, the Output dot moving pan and level. Not seen there: the clear cross (it shows only under a real pointer; measured headless over the arrow), Keys hidden in a plugin host, the Mac and Linux screens.
+- Open from rc.2: sharing out the Synth view's spare height (4 px with the pinned row shown, 80 hidden) is the owner's choice; the README's and the guide's pictures still show Ice.
+- The owner's word: `AGENTS.md` is the main instruction file, `CLAUDE.md` and `GEMINI.md` point to it. Its content was cut from 25 KB to 11 KB: the rules from before 1.0, the full local sound runs, the listening pass and release history removed; details left to the documents that hold them. Added on his pick: the build pitfalls and the rules of a shared checkout. Not taken, his pick: the rules on his computer's folders and on how work is run stay out of the file.
+- Asked on the side, parked in TODO.md: Flatpak. The app would need the GNOME runtime for WebKitGTK and sound through PipeWire; plugins for Flatpak DAWs go to Flathub as `org.freedesktop.LinuxAudio.Plugins` add-ons, where the web view is the risk. Not for 1.0.
+
+## D703: cards 98 high, the pinned row always shown (2026-12-30)
+
+- The owner's pick from four drawn options for the Synth view's spare height: "B, but the pinned row is always visible. no toggle switch." Built in 9b502b0d.
+- B: every card 98 high (was 94), by `designHeights::laneTopPad` 4 to 2; the lanes keep their heights and places. A card's value line now ends about 6.5 px above its bottom edge, was 2.5. Measured before the pick: every card was equally tight, and pictures and knobs do not grow with a card, which is why giving the height to the picture rows or the Mods lane was dropped.
+- The pinned row has no switch any more; `view.controlsShown` and its older keys load, are ignored and are dropped at the next save. It was a setting of the computer, never a plugin parameter.
+- `designHeights::layerLane` is 102, as on the page; the fullest panel's sum is 990 (was 987). The lead's call: keep 990, since only the page's frame outside the app uses the sum and the app's window follows the measured page.
+- Seen in a test copy in the real app: the pinned row, no switch at the foot, values clear of the cards' edges. Open: the guide's pictures still show the old cards and the switch (with the Studio reshoot in TODO.md); two "Prototyping facts" tests fail on the Arp's Division list, from before this change.
+
+## D704: release candidate 3 of 1.0.0 (2026-12-30)
+
+- v1.0.0-rc.3 is out as the latest release, on c3307cca, on the owner's word "Release rc.3": D703's cards 98 high and the pinned row always shown. Validators run 52760826187 green on the commit; release run 52764826434 published 19 files; the Scoop bucket offers 1.0.0-rc.3.
+- Not checked by hand: an update through Scoop on the owner's computer, a DAW, the Mac and Linux screens.
