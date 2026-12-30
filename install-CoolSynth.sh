@@ -99,4 +99,3 @@ if wants lv2 && command -v lv2ls >/dev/null 2>&1; then
     lv2ls | grep -i coolsynth | sed 's/^/      /' || note "      (not listed - check ~/.lv2/CoolSynth.lv2)"
 fi
 note "Run the app with: coolsynth   (if ~/.local/bin is on your PATH)"
-
